@@ -10,7 +10,7 @@
 <h1 align="center">JurisForce Enunciados Jurídicos</h1>
 
 <p align="center">
-  <b>29.129 enunciados oficiais das Jornadas do CJF. ENFAM e jurisprudência selecionada/boletins do TCU — saneados. sem duplicatas e com URL oficial.</b>
+  <b>29.129 enunciados oficiais das Jornadas do CJF, ENFAM e jurisprudência selecionada/boletins do TCU — saneados, sem duplicatas e com URL oficial.</b>
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 
 Este repositório é mantido pela **[JurisForce](https://jurisforce.com.br)** — o sistema operacional do caso jurídico: casos, estratégia, prazos, pesquisa ancorada em fonte oficial, investigação e financeiro no mesmo fluxo. A tecnologia assiste; o advogado decide.
 
-- **Acervo completo (43,7M+ decisões, 1,2M+ normas, precedentes e enunciados):** [JurisForce/acervo-juridico-brasileiro](https://github.com/JurisForce/acervo-juridico-brasileiro)
+- **Acervo completo (44,5M+ decisões, 1,2M+ normas, precedentes e enunciados):** [JurisForce/acervo-juridico-brasileiro](https://github.com/JurisForce/acervo-juridico-brasileiro)
 - **Site oficial:** [jurisforce.com.br](https://jurisforce.com.br)
 - **Licença dos dados:** [Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)](LICENSE). Ao reutilizar, cite *"JurisForce — Acervo Jurídico Brasileiro"* e preserve a fonte oficial de cada registro. **Uso comercial:** licença separada sob consulta em [jurisforce.com.br/contato](https://jurisforce.com.br/contato).
 - **Código de exemplo e scripts:** MIT.
