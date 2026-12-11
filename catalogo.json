@@ -1,0 +1,48 @@
+{
+  "gerado_em": "2026-12-11",
+  "total_enunciados": 29129,
+  "colecoes": [
+    {
+      "orgao": "CJF",
+      "arquivo": "dados/cjf__jornadas-de-direito.jsonl.gz",
+      "registros": 1777,
+      "bytes": 575601
+    },
+    {
+      "orgao": "ENFAM",
+      "arquivo": "dados/enfam__enunciados-da-enfam.jsonl.gz",
+      "registros": 162,
+      "bytes": 25717
+    },
+    {
+      "orgao": "TCU",
+      "arquivo": "dados/tcu__boletim-de-jurisprudencia.jsonl.gz",
+      "registros": 6080,
+      "bytes": 962319
+    },
+    {
+      "orgao": "TCU",
+      "arquivo": "dados/tcu__boletim-de-pessoal.jsonl.gz",
+      "registros": 1556,
+      "bytes": 234129
+    },
+    {
+      "orgao": "TCU",
+      "arquivo": "dados/tcu__informativo-de-licitacoes-e-contratos.jsonl.gz",
+      "registros": 1996,
+      "bytes": 2119207
+    },
+    {
+      "orgao": "TCU",
+      "arquivo": "dados/tcu__jurisprudencia-selecionada.jsonl.gz",
+      "registros": 17029,
+      "bytes": 27032998
+    },
+    {
+      "orgao": "TCU",
+      "arquivo": "dados/tcu__respostas-a-consultas.jsonl.gz",
+      "registros": 529,
+      "bytes": 1426504
+    }
+  ]
+}
