@@ -1,6 +1,6 @@
 {
   "gerado_em": "2026-12-11",
-  "total_enunciados": 29129,
+  "total_enunciados": 29475,
   "colecoes": [
     {
       "orgao": "CJF",
@@ -13,6 +13,42 @@
       "arquivo": "dados/enfam__enunciados-da-enfam.jsonl.gz",
       "registros": 162,
       "bytes": 25717
+    },
+    {
+      "orgao": "FONAJE",
+      "arquivo": "dados/fonaje__enunciados-civeis.jsonl.gz",
+      "registros": 178,
+      "bytes": 16498
+    },
+    {
+      "orgao": "FONAJE",
+      "arquivo": "dados/fonaje__enunciados-criminais.jsonl.gz",
+      "registros": 133,
+      "bytes": 11645
+    },
+    {
+      "orgao": "FONAJE",
+      "arquivo": "dados/fonaje__enunciados-fazenda-publica.jsonl.gz",
+      "registros": 17,
+      "bytes": 2445
+    },
+    {
+      "orgao": "PGFN",
+      "arquivo": "dados/pgfn__enunciados-lei-14133.jsonl.gz",
+      "registros": 9,
+      "bytes": 3357
+    },
+    {
+      "orgao": "PGFN",
+      "arquivo": "dados/pgfn__enunciados-lei-8666.jsonl.gz",
+      "registros": 7,
+      "bytes": 2090
+    },
+    {
+      "orgao": "PGFN",
+      "arquivo": "dados/pgfn__enunciados-revogados.jsonl.gz",
+      "registros": 2,
+      "bytes": 971
     },
     {
       "orgao": "TCU",

@@ -10,7 +10,7 @@
 <h1 align="center">JurisForce Enunciados Jurídicos</h1>
 
 <p align="center">
-  <b>29.129 enunciados oficiais das Jornadas do CJF, ENFAM e jurisprudência selecionada/boletins do TCU — saneados, sem duplicatas e com URL oficial.</b>
+  <b>29.475 enunciados oficiais das Jornadas do CJF, ENFAM, FONAJE (Cíveis, Criminais e Fazenda Pública), PGFN (Lei 14.133/21) e jurisprudência selecionada/boletins do TCU — saneados, sem duplicatas e com URL oficial.</b>
 </p>
 
 <p align="center">
@@ -20,9 +20,10 @@
 ---
 ## O que foi saneado neste dataset
 
+- **FONAJE e PGFN incluídos:** 328 enunciados oficiais dos Juizados Especiais (FONAJE/CNJ) e 18 enunciados administrativos da PGFN (Licitações e Contratos — Lei nº 14.133/2021 e Lei nº 8.666/1993).
 - **Arrays JSON reais:** `referencias_legais` e `indexacao` normalizados como listas nativas (não strings serializadas).
 - **Sem duplicação no TCU:** súmulas e respostas a consultas removidas da jurisprudência selecionada para não duplicar registros.
-- **100% com fonte oficial preservada:** campo `fonte.url` preenchido para todas as coleções (CJF, ENFAM e TCU).
+- **100% com fonte oficial preservada:** campo `fonte.url` preenchido para todas as coleções (CJF, ENFAM, FONAJE, PGFN e TCU).
 
 ## Coleções (2026-12-11)
 
@@ -30,6 +31,12 @@
 |---|---|---:|---:|
 | **CJF** | `dados/cjf__jornadas-de-direito.jsonl.gz` | 1.777 | 562.1 KB |
 | **ENFAM** | `dados/enfam__enunciados-da-enfam.jsonl.gz` | 162 | 25.1 KB |
+| **FONAJE** | `dados/fonaje__enunciados-civeis.jsonl.gz` | 178 | 16.1 KB |
+| **FONAJE** | `dados/fonaje__enunciados-criminais.jsonl.gz` | 133 | 11.4 KB |
+| **FONAJE** | `dados/fonaje__enunciados-fazenda-publica.jsonl.gz` | 17 | 2.4 KB |
+| **PGFN** | `dados/pgfn__enunciados-lei-14133.jsonl.gz` | 9 | 3.3 KB |
+| **PGFN** | `dados/pgfn__enunciados-lei-8666.jsonl.gz` | 7 | 2.0 KB |
+| **PGFN** | `dados/pgfn__enunciados-revogados.jsonl.gz` | 2 | 0.9 KB |
 | **TCU** | `dados/tcu__boletim-de-jurisprudencia.jsonl.gz` | 6.080 | 939.8 KB |
 | **TCU** | `dados/tcu__boletim-de-pessoal.jsonl.gz` | 1.556 | 228.6 KB |
 | **TCU** | `dados/tcu__informativo-de-licitacoes-e-contratos.jsonl.gz` | 1.996 | 2069.5 KB |
